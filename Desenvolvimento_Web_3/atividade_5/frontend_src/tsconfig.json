@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    /* Configurações do Navegador */
+    "target": "es6",              // Compila para JS moderno (compatível com navegadores)
+    "lib": ["dom", "es2015"],     // Inclui tipos do DOM (document, fetch) e ES6
+    "module": "es6",              // Usa módulos ES6
+
+    /* Onde salvar o arquivo compilado */
+    "outDir": "../public",        // Salva o JS compilado na pasta 'public'
+    "rootDir": ".",               // Onde estão os arquivos TS de origem
+
+    /* Qualidade de Código */
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true
+  },
+  "include": ["**/*.ts"] // Quais arquivos compilar
+}

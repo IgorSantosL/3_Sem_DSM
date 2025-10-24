@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Discos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Gerenciador de Coleção (Vinil/CD)</h1>
+
+  <form id="disco-form">
+    <input type="hidden" id="disco-id">
+
+    <div class="form-group">
+      <label for="título">Título:</label>
+      <input type="text" id="título" required>
+    </div>
+    <div class="form-group">
+      <label for="artista">Artista:</label>
+      <input type="text" id="artista" required>
+    </div>
+    <div class="form-group-inline">
+      <div class="form-group">
+        <label for="ano">Ano:</label>
+        <input type="number" id="ano" required>
+      </div>
+      <div class="form-group">
+        <label for="gênero">Gênero:</label>
+        <input type="text" id="gênero" required>
+      </div>
+    </div>
+    <div class="form-group-inline">
+      <div class="form-group">
+        <label for="formato">Formato:</label>
+        <select id="formato" required>
+          <option value="">Selecione...</option>
+          <option value="Vinil">Vinil</option>
+          <option value="CD">CD</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="preço">Preço (R$):</label>
+        <input type="number" id="preço" step="0.01" required>
+      </div>
+    </div>
+    <button type="submit">Salvar</button>
+    <button type="button" id="btn-cancelar" class="hidden">Cancelar Edição</button>
+  </form>
+
+  <h2>Discos Cadastrados</h2>
+  <table id="discos-table">
+    <thead>
+      <tr>
+        <th>Título</th>
+        <th>Artista</th>
+        <th>Ano</th>
+        <th>Formato</th>
+        <th>Preço (R$)</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody id="discos-tbody">
+      </tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>

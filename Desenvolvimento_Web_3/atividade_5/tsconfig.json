@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "es2016",
+    "module": "commonjs",
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  // --- Adicione estas duas linhas ---
+  "include": ["src/**/*"], // Diz ao TS para compilar APENAS o que está em 'src'
+  "exclude": ["node_modules", "frontend_src"] // Ignora explicitamente estas pastas
+}
